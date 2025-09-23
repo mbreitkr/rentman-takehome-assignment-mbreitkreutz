@@ -5,9 +5,10 @@
       justify-content: space-between;
       align-items: center;
 
-      .chevron-up {
+      .icon-chevron {
         height: var(--spacing-default);
         width: var(--spacing-default);
+        cursor: pointer;
       }
     }
 
