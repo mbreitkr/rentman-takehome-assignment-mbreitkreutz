@@ -1,0 +1,7 @@
+<div class="item">
+  <input type="checkbox" [id]="itemId()" />
+  <!-- TODO: Check on style binding -->
+  <label [for]="itemId()" [style.font-weight]="isLabelBold() ? '600' : ''">{{
+    itemLabel()
+  }}</label>
+</div>

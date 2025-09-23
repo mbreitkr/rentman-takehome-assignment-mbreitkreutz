@@ -1,0 +1,22 @@
+:host {
+  .folder {
+    .folder-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .chevron-up {
+        height: var(--spacing-default);
+        width: var(--spacing-default);
+      }
+    }
+
+    .folder-item:hover {
+      background-color: var(--color-hover);
+    }
+
+    .folder-content {
+      padding-left: 8px;
+    }
+  }
+}
