@@ -1,1 +1,24 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --border-radius-default: 3px;
+  --font-size-default: 14px;
+  --spacing-default: 16px;
+
+  --color-surface: hsl(0, 0%, 100%);
+  --color-hover: hsl(0, 0%, 96%);
+  --color-text: hsl(195, 3%, 24%);
+  --color-border: hsl(210, 0%, 89%);
+  --color-primary: hsl(213, 97%, 53%);
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    line-height: 1;
+    font-family: Inter, "Helvetica Neue", sans-serif;
+    font-size: var(--font-size-default);
+    color: var(--color-text);
+  }
+}

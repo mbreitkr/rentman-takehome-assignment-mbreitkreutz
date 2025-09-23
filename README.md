@@ -1,6 +1,23 @@
-# RentmanTakehomeAssignmentMbreitkreutz
+# Rentman Take Home Assignment
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.4.
+
+## Prerequisites
+
+- Node.js v20.19.0 or newer
+
+## Completion notes
+
+Given the complexity of the problem and my available completion time, I was only able to implement a static layout according to the design, and wire up some simple logic for opening/closing the folders. I wasn't able to implement:
+
+- Loading the response.json data in via a mock API
+- Dynamically generating the list nodes from said response data
+- Displaying the selected item IDs
+- Implementing the clear functionality for the folder
+
+Given a fair amount more time, I'm sure I'd be able to come up with a solution that satisfies all the requirements.
+
+Additionally, I would want to implement tests on these features with more time.
 
 ## Development server
 
